@@ -73,3 +73,23 @@ Does the score align with tactical needs?
 Is the output easy to interpret and use?
 
 This feedback is essential before full implementation.
+
+# Reflection on Innovation and Version Control
+How Branches Support Low-Risk Experimentation
+
+Branches allow analysts to test new ideas (like the Player Impact Score) without affecting the main project. This reduces risk and encourages experimentation.
+
+How GitHub Helps Analytics Gain Traction
+
+GitHub enables clear documentation, version tracking, and collaboration. Decision-makers can see how the project evolves, making it easier to trust and adopt.
+
+Connection to Chapter 7
+
+This workflow reflects the innovation process described by Benjamin C. Alamar:
+
+Creative: Idea generation
+Prototyping: Testing new metrics in a branch
+Engagement: Gathering feedback
+Build: Merging improvements into the main project
+
+This structured approach helps ensure analytics ideas move from concept to real-world decision-making.
