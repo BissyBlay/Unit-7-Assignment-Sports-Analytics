@@ -44,6 +44,22 @@ This project is currently in the creative phase.
 
 The idea has been clearly defined, but it has not yet been tested or implemented. According to Benjamin C. Alamar, this phase focuses on generating ideas that could improve decision-making before moving into prototyping and engagement.
 
+# Prototype Enhancement 
+What is Being Changed
+
+The prototype introduces a new metric called: “Player Impact Score”
+
+This metric combines:
+
+Offensive contribution (goals, assists, xG)
+Playmaking (xA, key passes)
+Defensive contribution
+
+Why This Improves Decision-Making
+
+Instead of analyzing multiple separate statistics, decision-makers receive a single, simplified score that reflects overall player value.
+
+This reduces complexity and allows faster comparisons between players.
 # Prototype Evaluation
 
 Should the Prototype Be Integrated?
